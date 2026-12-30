@@ -1,0 +1,45 @@
+# Build artifacts
+build/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Release installer
+release/*.exe
+
+# Documentation (if not version-controlled)
+Docs/Trust_Submission_v3.0.0/
+
+# Screenshots and scratch
+scratch/
+scratch/screenshots/
+
+# Virtual environment
+.venv/
+env/
+
+# Inno Setup temporary files
+*.iss
+
+# PyInstaller temporary files
+*.manifest
+
+# IDE specific
+.vscode/
+.idea/
+
+# Test cache
+.pytest_cache/
+
+# Documentation
+/Docs/

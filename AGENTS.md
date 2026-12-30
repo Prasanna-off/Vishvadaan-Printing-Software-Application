@@ -1,0 +1,21 @@
+# AGENTS.md — Permanent Development Instructions
+
+- Preserve existing architecture, working features and user data.
+- Continue using Python, PySide6 and SQLite.
+- Maintain offline-first functionality.
+- Inspect only files relevant to the current task.
+- Read documentation only when necessary.
+- Reuse existing services, utilities and UI components.
+- Avoid unrelated refactoring and unnecessary dependencies.
+- Use backward-compatible database migrations.
+- Back up the database before migrations.
+- Store financial amounts using integer paise or Decimal, never floating-point.
+- Preserve financial history, audit logs and deletion restrictions.
+- Preserve exact physical printing dimensions and calibration settings.
+- Never silently scale stationery.
+- Run only essential targeted tests during development.
+- Defer comprehensive regression testing until Phase 12.9.
+- Do not rebuild the installer unless requested.
+- Minimize token consumption and unnecessary tool calls.
+- Keep completion reports concise.
+- Implement only the requested phase and stop.

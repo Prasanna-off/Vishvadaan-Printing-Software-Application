@@ -1,0 +1,10 @@
+# Vishvadaan Printing Software — Python dependencies
+# Phase 1 core + approved stack from Docs/docs/TRD.md
+PySide6>=6.8,<7.0
+SQLAlchemy>=2.0,<3.0
+alembic>=1.14,<2.0
+reportlab>=4.2,<5.0
+openpyxl>=3.1,<4.0
+Pillow>=11.0,<13.0
+argon2-cffi>=23.1,<26.0
+pytest>=8.3,<10.0
